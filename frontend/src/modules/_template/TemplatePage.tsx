@@ -81,8 +81,7 @@ export default function TemplatePage() {
         <p style={{ color: "var(--slate)" }}>No items yet.</p>
       ) : (
         <div className="card" style={{ overflow: "hidden", maxWidth: 720 }}>
-          <div style={{ overflowX: "auto", border: "1px solid var(--line)", borderRadius: "var(--radius-sm)" }}>
-          <table style={{ margin: 0 }}>
+          <table>
             <thead>
               <tr>
                 <th>Title</th>
@@ -108,7 +107,6 @@ export default function TemplatePage() {
               ))}
             </tbody>
           </table>
-          </div>
         </div>
       )}
     </div>

@@ -39,8 +39,7 @@ export default function ThirdPartyRiskPage() {
         {loading ? (
           <p style={{ padding: 18 }}>Loading…</p>
         ) : (
-          <div style={{ overflowX: "auto", border: "1px solid var(--line)", borderRadius: "var(--radius-sm)" }}>
-          <table style={{ margin: 0 }}>
+          <table>
             <thead>
               <tr>
                 <th>Item</th>
@@ -76,7 +75,6 @@ export default function ThirdPartyRiskPage() {
               )}
             </tbody>
           </table>
-          </div>
         )}
       </div>
 
