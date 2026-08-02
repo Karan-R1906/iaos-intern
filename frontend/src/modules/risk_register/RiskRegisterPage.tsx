@@ -49,7 +49,8 @@ export default function RiskRegisterPage() {
   return (
     <div style={{ display: "grid", gap: 24, gridTemplateColumns: "1.5fr 1fr" }}>
       <div className="card" style={{ overflow: "hidden", height: "fit-content" }}>
-        <table>
+        <div style={{ overflowX: "auto", border: "1px solid var(--line)", borderRadius: "var(--radius-sm)" }}>
+          <table style={{ margin: 0 }}>
           <thead>
             <tr>
               <th>Risk</th>
@@ -100,6 +101,7 @@ export default function RiskRegisterPage() {
             )}
           </tbody>
         </table>
+          </div>
       </div>
 
       <form className="card" style={{ padding: 22 }} onSubmit={add}>

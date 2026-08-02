@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { CurrencyProvider, useCurrency } from "./CurrencyContext";
 import GateEntryMatchPage from "./pages/GateEntryMatchPage";
 import PutawayBinAccuracyPage from "./pages/PutawayBinAccuracyPage";
 import PickPackDispatchAccuracyPage from "./pages/PickPackDispatchAccuracyPage";
@@ -57,7 +58,16 @@ const STANDARD_PAGES = [
 ];
 
 export default function WarehouseMovementPage() {
+  return (
+    <CurrencyProvider>
+      <WarehouseMovementPageContent />
+    </CurrencyProvider>
+  );
+}
+
+function WarehouseMovementPageContent() {
   const [activeTab, setActiveTab] = useState("dashboard");
+  const { currency, toggleCurrency } = useCurrency();
 
   const activePage =
     DOMAIN_PAGES.find((p) => p.id === activeTab) ||
@@ -122,6 +132,13 @@ export default function WarehouseMovementPage() {
 
       {/* Main Content Area */}
       <div>
+        <div style={{ display: "flex", justifyContent: "flex-end", marginBottom: 16 }}>
+          <button onClick={toggleCurrency} className="btn btn-ghost" style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--canvas)", border: "1px solid var(--line)", borderRadius: 20 }}>
+            <span style={{ fontWeight: currency === 'USD' ? 600 : 400, color: currency === 'USD' ? 'var(--navy)' : 'var(--slate)' }}>USD ($)</span>
+            <span style={{ color: "var(--line)" }}>|</span>
+            <span style={{ fontWeight: currency === 'INR' ? 600 : 400, color: currency === 'INR' ? 'var(--navy)' : 'var(--slate)' }}>INR (₹)</span>
+          </button>
+        </div>
         <ActiveComponent />
       </div>
     </div>

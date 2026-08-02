@@ -39,7 +39,8 @@ export default function LogisticsFreightPage() {
         {loading ? (
           <p style={{ padding: 18 }}>Loading…</p>
         ) : (
-          <table>
+          <div style={{ overflowX: "auto", border: "1px solid var(--line)", borderRadius: "var(--radius-sm)" }}>
+          <table style={{ margin: 0 }}>
             <thead>
               <tr>
                 <th>Item</th>
@@ -75,6 +76,7 @@ export default function LogisticsFreightPage() {
               )}
             </tbody>
           </table>
+          </div>
         )}
       </div>
 
