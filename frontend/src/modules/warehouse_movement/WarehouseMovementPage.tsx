@@ -132,14 +132,8 @@ function WarehouseMovementPageContent() {
 
       {/* Main Content Area */}
       <div>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 24, gap: 16 }}>
-          <div>
-            <h1 style={{ fontSize: "24px", fontWeight: 700, color: "var(--ink)", margin: "0 0 8px 0" }}>Warehouse & Movement</h1>
-            <p style={{ color: "var(--slate)", margin: 0, maxWidth: "800px", lineHeight: "1.5" }}>
-              Comprehensive audit framework designed to evaluate and optimize warehouse operations, inventory control, and logistics processes. This module helps identify inefficiencies, monitor compliance, and mitigate risks across the entire supply chain lifecycle, ensuring accurate and secure material handling.
-            </p>
-          </div>
-          <button onClick={toggleCurrency} className="btn btn-ghost" style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--canvas)", border: "1px solid var(--line)", borderRadius: 20, flexShrink: 0 }}>
+        <div style={{ display: "flex", justifyContent: "flex-end", marginBottom: 16 }}>
+          <button onClick={toggleCurrency} className="btn btn-ghost" style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--canvas)", border: "1px solid var(--line)", borderRadius: 20 }}>
             <span style={{ fontWeight: currency === 'USD' ? 600 : 400, color: currency === 'USD' ? 'var(--navy)' : 'var(--slate)' }}>USD ($)</span>
             <span style={{ color: "var(--line)" }}>|</span>
             <span style={{ fontWeight: currency === 'INR' ? 600 : 400, color: currency === 'INR' ? 'var(--navy)' : 'var(--slate)' }}>INR (₹)</span>
